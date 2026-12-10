@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "2.7",
-  "code": 18,
-  "notes": "• صورة شخصية لكل موظف\n• الإيميل في بيانات الموظف\n• نماذج PDF للإجازات والأذونات والقسائم والمخالصة: طباعة وإرسال بالإيميل",
-  "notes_en": "• Profile photo for every employee\n• Email in employee details\n• PDF forms for leaves, permissions, payslips and settlements: print and send by email"
+  "version": "2.8",
+  "code": 19,
+  "notes": "• صورة شخصية لكل موظف\n• الإيميل في بيانات الموظف\n• نماذج PDF للإجازات والأذونات والقسائم والمخالصة: طباعة وإرسال بالإيميل\n• شعار الشركة على كل الملفات وتقارير Excel",
+  "notes_en": "• Profile photo for every employee\n• Email in employee details\n• PDF forms for leaves, permissions, payslips and settlements\n• Company logo on all files and Excel reports"
  }
 }
