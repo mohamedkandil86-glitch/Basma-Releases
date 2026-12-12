@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "3.1",
-  "code": 22,
-  "notes": "• التأمينات الاجتماعية للمواطنين ودعم العمالة حسب كل دولة\n• قوانين العمل في 7 دول\n• إيميل تلقائي للمدير وشعار الشركة ونماذج PDF",
-  "notes_en": "• Citizen social insurance and government wage support per country\n• Labour laws for 7 countries\n• Auto email, company logo and PDF forms"
+  "version": "3.2",
+  "code": 23,
+  "notes": "• بنود الراتب حسب شركتك: أضف أو احذف أي بدل أو استقطاع\n• بنود إضافية لكل شهر (عمولة، جزاء، قسط...)\n• تأمينات المواطن وقوانين العمل في 7 دول",
+  "notes_en": "• Custom salary items: add or remove any allowance or deduction\n• Extra monthly lines (commission, penalty, installment...)\n• Citizen insurance and labour laws for 7 countries"
  }
 }
