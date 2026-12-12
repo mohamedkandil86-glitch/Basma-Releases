@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "2.9",
-  "code": 20,
-  "notes": "• صورة شخصية لكل موظف وإيميل في بياناته\n• نماذج PDF للطلبات والقسائم والمخالصة\n• شعار الشركة على كل الملفات وتقارير Excel\n• إيميل تلقائي للمدير بكل طلب جديد",
-  "notes_en": "• Profile photos and employee email\n• PDF forms for requests, payslips and settlements\n• Company logo on all files and Excel reports\n• Automatic email to the manager for every new request"
+  "version": "3.0",
+  "code": 21,
+  "notes": "• اختيار دولة الشركة وتطبيق قانون العمل: الكويت، السعودية، الإمارات، قطر، البحرين، عُمان، مصر\n• الإجازات والمرضية ونهاية الخدمة والعملة حسب كل دولة\n• إيميل تلقائي للمدير وشعار الشركة ونماذج PDF",
+  "notes_en": "• Company country with its labour law: Kuwait, KSA, UAE, Qatar, Bahrain, Oman, Egypt\n• Leaves, sick pay, end of service and currency per country\n• Auto email, company logo and PDF forms"
  }
 }
