@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "3.0",
-  "code": 21,
-  "notes": "• اختيار دولة الشركة وتطبيق قانون العمل: الكويت، السعودية، الإمارات، قطر، البحرين، عُمان، مصر\n• الإجازات والمرضية ونهاية الخدمة والعملة حسب كل دولة\n• إيميل تلقائي للمدير وشعار الشركة ونماذج PDF",
-  "notes_en": "• Company country with its labour law: Kuwait, KSA, UAE, Qatar, Bahrain, Oman, Egypt\n• Leaves, sick pay, end of service and currency per country\n• Auto email, company logo and PDF forms"
+  "version": "3.1",
+  "code": 22,
+  "notes": "• التأمينات الاجتماعية للمواطنين ودعم العمالة حسب كل دولة\n• قوانين العمل في 7 دول\n• إيميل تلقائي للمدير وشعار الشركة ونماذج PDF",
+  "notes_en": "• Citizen social insurance and government wage support per country\n• Labour laws for 7 countries\n• Auto email, company logo and PDF forms"
  }
 }
