@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "3.2",
-  "code": 23,
-  "notes": "• بنود الراتب حسب شركتك: أضف أو احذف أي بدل أو استقطاع\n• بنود إضافية لكل شهر (عمولة، جزاء، قسط...)\n• تأمينات المواطن وقوانين العمل في 7 دول",
-  "notes_en": "• Custom salary items: add or remove any allowance or deduction\n• Extra monthly lines (commission, penalty, installment...)\n• Citizen insurance and labour laws for 7 countries"
+  "version": "3.3",
+  "code": 24,
+  "notes": "• خصم التأخير والخروج المبكر (اختياري من الإعدادات)\n• زرار سريع لتغيير اللغة E / ع\n• بنود الراتب حسب شركتك",
+  "notes_en": "• Optional lateness / early-leave deduction\n• Quick language button E / ع\n• Custom salary items"
  }
 }
