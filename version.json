@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "3.3",
-  "code": 24,
-  "notes": "• خصم التأخير والخروج المبكر (اختياري من الإعدادات)\n• زرار سريع لتغيير اللغة E / ع\n• بنود الراتب حسب شركتك",
-  "notes_en": "• Optional lateness / early-leave deduction\n• Quick language button E / ع\n• Custom salary items"
+  "version": "3.4",
+  "code": 25,
+  "notes": "• تحسين شكل شاشة بنود الراتب والبنود الشهرية\n• تحسين نماذج PDF\n• خصم التأخير وزرار اللغة E / ع",
+  "notes_en": "• Cleaner salary items and monthly lines\n• Better PDF documents\n• Lateness deduction and E / ع language button"
  }
 }
