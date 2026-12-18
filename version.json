@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "3.5",
-  "code": 26,
-  "notes": "• تقرير أرصدة الإجازات حتى أي تاريخ (للمدير)\n• تحسينات في بنود الراتب ونماذج PDF",
-  "notes_en": "• Leave balances report as of any date (admin)\n• Salary items and PDF improvements"
+  "version": "3.6",
+  "code": 27,
+  "notes": "• الإجازة السنوية: الجمعة والعطلات الرسمية بس اللي ما بتتعدّش\n• تقرير أرصدة الإجازات حتى أي تاريخ",
+  "notes_en": "• Annual leave: only Friday and official holidays are not counted\n• Leave balances report as of any date"
  }
 }
