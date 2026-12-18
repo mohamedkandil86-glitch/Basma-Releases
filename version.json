@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "3.4",
-  "code": 25,
-  "notes": "• تحسين شكل شاشة بنود الراتب والبنود الشهرية\n• تحسين نماذج PDF\n• خصم التأخير وزرار اللغة E / ع",
-  "notes_en": "• Cleaner salary items and monthly lines\n• Better PDF documents\n• Lateness deduction and E / ع language button"
+  "version": "3.5",
+  "code": 26,
+  "notes": "• تقرير أرصدة الإجازات حتى أي تاريخ (للمدير)\n• تحسينات في بنود الراتب ونماذج PDF",
+  "notes_en": "• Leave balances report as of any date (admin)\n• Salary items and PDF improvements"
  }
 }
