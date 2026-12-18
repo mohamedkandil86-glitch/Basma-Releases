@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "3.6",
-  "code": 27,
-  "notes": "• الإجازة السنوية: الجمعة والعطلات الرسمية بس اللي ما بتتعدّش\n• تقرير أرصدة الإجازات حتى أي تاريخ",
-  "notes_en": "• Annual leave: only Friday and official holidays are not counted\n• Leave balances report as of any date"
+  "version": "3.7",
+  "code": 28,
+  "notes": "• المرضية بتظهر بالأيام بأجر كامل (من 15) لكل سنة\n• الإجازة السنوية: الجمعة والعطلات الرسمية بس اللي ما بتتعدّش\n• تقرير أرصدة الإجازات حتى أي تاريخ",
+  "notes_en": "• Sick leave shown as fully-paid days (of 15) per year\n• Annual leave: only Friday and official holidays not counted\n• Leave balances report as of any date"
  }
 }
