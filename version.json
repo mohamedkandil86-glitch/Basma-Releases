@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "3.9",
-  "code": 30,
-  "notes": "• الأقسام والفروع ومدير لكل قسم\n• موافقة على مرحلتين: مدير القسم ثم الإدارة\n• حضور الفريق لمدير القسم\n• التوقيع الإلكتروني على نماذج الطلبات",
-  "notes_en": "• Departments & branches with a manager each\n• Two-stage approval: dept. manager then management\n• Team attendance for dept. managers\n• E-signatures on request forms"
+  "version": "4.0",
+  "code": 31,
+  "notes": "• تقرير نهاية الخدمة لكل موظف حتى أي تاريخ\n• الأقسام والفروع وموافقة على مرحلتين\n• التوقيع الإلكتروني على نماذج الطلبات",
+  "notes_en": "• End-of-service report per employee as of any date\n• Departments & two-stage approval\n• E-signatures on request forms"
  }
 }
