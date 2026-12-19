@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "3.8",
-  "code": 29,
-  "notes": "• توقيع إلكتروني لكل مستخدم بينزل على نماذج الطلبات PDF\n• المرضية بتظهر بالأيام بأجر كامل (من 15)\n• تقرير أرصدة الإجازات حتى أي تاريخ",
-  "notes_en": "• E-signature for every user, added to request PDFs\n• Sick leave shown as fully-paid days (of 15)\n• Leave balances report as of any date"
+  "version": "3.9",
+  "code": 30,
+  "notes": "• الأقسام والفروع ومدير لكل قسم\n• موافقة على مرحلتين: مدير القسم ثم الإدارة\n• حضور الفريق لمدير القسم\n• التوقيع الإلكتروني على نماذج الطلبات",
+  "notes_en": "• Departments & branches with a manager each\n• Two-stage approval: dept. manager then management\n• Team attendance for dept. managers\n• E-signatures on request forms"
  }
 }
