@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "4.0",
-  "code": 31,
-  "notes": "• تقرير نهاية الخدمة لكل موظف حتى أي تاريخ\n• الأقسام والفروع وموافقة على مرحلتين\n• التوقيع الإلكتروني على نماذج الطلبات",
-  "notes_en": "• End-of-service report per employee as of any date\n• Departments & two-stage approval\n• E-signatures on request forms"
+  "version": "4.1",
+  "code": 32,
+  "notes": "• المدير يقدر يرفع البطاقة المدنية لأي موظف (ولنفسه)\n• تقرير نهاية الخدمة لكل موظف حتى أي تاريخ\n• الأقسام والفروع وموافقة على مرحلتين",
+  "notes_en": "• Management can upload any employee's civil ID\n• End-of-service report per employee\n• Departments & two-stage approval"
  }
 }
