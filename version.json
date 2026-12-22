@@ -2,9 +2,9 @@
  "version": "2.4",
  "code": 15,
  "notice": {
-  "version": "4.1",
-  "code": 32,
-  "notes": "• المدير يقدر يرفع البطاقة المدنية لأي موظف (ولنفسه)\n• تقرير نهاية الخدمة لكل موظف حتى أي تاريخ\n• الأقسام والفروع وموافقة على مرحلتين",
-  "notes_en": "• Management can upload any employee's civil ID\n• End-of-service report per employee\n• Departments & two-stage approval"
+  "version": "4.2",
+  "code": 33,
+  "notes": "• عنوان ومنطقة لكل فرع، وموقع بصمة خاص لكل فرع\n• المدير يقدر يرفع البطاقة المدنية لأي موظف\n• تقرير نهاية الخدمة لكل موظف",
+  "notes_en": "• Area/address and own check-in site per branch\n• Management can upload any employee's civil ID\n• End-of-service report per employee"
  }
 }
